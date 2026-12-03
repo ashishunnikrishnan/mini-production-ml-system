@@ -1,0 +1,22 @@
+{
+  "batch_1": {
+    "median_sec": 0.0039,
+    "records_per_sec": 256.0
+  },
+  "batch_100": {
+    "median_sec": 0.0038,
+    "records_per_sec": 26426.0
+  },
+  "batch_1000": {
+    "median_sec": 0.0059,
+    "records_per_sec": 170710.0
+  },
+  "batch_10000": {
+    "median_sec": 0.028,
+    "records_per_sec": 357525.0
+  },
+  "batch_50000": {
+    "median_sec": 0.1192,
+    "records_per_sec": 419394.0
+  }
+}

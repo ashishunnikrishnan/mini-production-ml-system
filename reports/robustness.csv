@@ -1,0 +1,6 @@
+Case,Model used,NaN scores,Fraud recall,Legit flag rate,Mean fraud score,Mean |score change| (frauds)
+clean (reference),primary,0,0.743,0.0000,0.739,0.000
+10 of 29 features missing,primary,0,0.446,0.0000,0.321,0.422
+ALL 28 V-features missing,primary,0,0.000,0.0000,0.000,0.739
+"extreme outliers (Amount=1e7, V1=1e6)",primary,0,0.757,0.0000,0.744,0.014
+zero amount,primary,0,0.730,0.0000,0.734,0.006
